@@ -1,0 +1,6 @@
+id_a,file_a,split_a,id_b,file_b,split_b,class,phash_distance,cross_split
+TMT-HE-224,9ed00c97-7867-4e6f-a274-f2bad77ecfaf___GH_HL Leaf 515.1.JPG,train,TMT-HE-244,e33cde2d-5103-48aa-bb82-490aa779312c___GH_HL Leaf 515.2.JPG,train,healthy,6,False
+TMT-LA-655,72b670f0-6553-41bd-a619-e4bead34917e___GHLB2 Leaf 109.JPG,val,TMT-LA-719,a3deb552-d098-4b15-992a-d6f2fc49ae4c___GHLB2 Leaf 109.1.JPG,train,late_blight,6,True
+TMT-LA-708,91b7baba-9b15-4f24-9db7-86ca95ac884c___GHLB2 Leaf 9087.JPG,train,TMT-LA-740,4a6b862b-d42f-42ea-81f5-60480236709a___GHLB2 Leaf 9083.JPG,train,late_blight,6,False
+TMT-HE-164,310d6f93-5075-44a2-80e4-57463adff105___GH_HL Leaf 449.1.JPG,train,TMT-HE-274,9c3ad610-7677-4f3c-9646-88069e0c61cb___GH_HL Leaf 449.2.JPG,train,healthy,8,False
+TMT-LA-750,e2e89956-491c-42a0-9154-6b8ef41cd63b___GHLB2 Leaf 8689.JPG,train,TMT-LA-762,dee4e35c-5c87-4922-9a1f-b97dcc40e7f1___GHLB2 Leaf 8690.JPG,test,late_blight,8,True

@@ -1,0 +1,6 @@
+scripts/img/
+scripts/rows.json
+*.ipynb_checkpoints/
+__pycache__/
+dataset/
+outputs/
