@@ -1,4 +1,4 @@
-# Proyek 3 — Pengaruh Kompresi JPEG terhadap Klasifikasi Penyakit Daun Tomat dengan CNN
+# Proyek 3 Pengaruh Kompresi JPEG terhadap Klasifikasi Penyakit Daun Tomat dengan CNN
 
 Proyek Akhir **KEB1412 Visi Komputer 2026/2027**, Kelompok 3. Durasi 3 minggu, bobot 15% nilai akhir, presentasi pekan ke-15.
 
